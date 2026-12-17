@@ -85,7 +85,7 @@ distinguishable syndrome sectors.
 
 A binary BCH-derived family has exactly iid fair error-sign marginals on every selected set
 of up to $`2s+1`$ slots, a zero-contrast diagnostic identical to independent fair corruption.
-For fixed $`\mu>0,0\lt\epsilon<1`$ and fixed integer $`s\ge0`$, along
+For fixed $`\mu>0,0\lt\epsilon\lt 1`$ and fixed integer $`s\ge0`$, along
 $`N=2^\ell`$ the [correlated-sign law](science/correlated_sign_cost.md#fixed-duration-optimal-bell-law) is
 
 ```math

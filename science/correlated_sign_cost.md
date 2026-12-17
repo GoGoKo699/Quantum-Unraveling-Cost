@@ -42,7 +42,7 @@ w_x=(1-p)^{N-|x|}p^{|x|},\qquad
 
 For a syndrome $`z`$ and integer $`R\ge1`$, let $`S_z(R)`$ be the sum of the
 largest $`R`$ weights $`w_x`$ with $`Hx=z`$ (all weights if fewer exist). Then
-the minimum initial Bell supply at error $`0\le\varepsilon<1`$ is exactly
+the minimum initial Bell supply at error $`0\le\varepsilon\lt 1`$ is exactly
 
 ```math
 \boxed{
@@ -213,10 +213,10 @@ input-independent marginal sign-error law.
 
 Retain the project's exact semigroup discretization
 $`p_N=(1-e^{-2\mu/N})/2`$, fixed $`\mu>0`$, and fixed positive
-$`\varepsilon<1`$. Define the usual Poisson quantile
+$`\varepsilon\lt 1`$. Define the usual Poisson quantile
 
 ```math
-k=\min\{j\ge0:\Pr[\operatorname{Pois}(\mu)\le j]\ge1-\varepsilon^2\}.
+k=\min\{j\ge0:\Pr[\mathrm{Pois}(\mu)\le j]\ge1-\varepsilon^2\}.
 ```
 
 For the BCH-derived sign family above, the following sharp logarithmic
@@ -246,9 +246,9 @@ of weight at most $`k`$; for $`k\le s`$ it has at most one. Retaining
 all of them captures the full binomial CDF through weight $`k`$.
 
 The [existing Poisson comparison](poisson_limit.md) uses iid
-$`X_i\sim\operatorname{Pois}(\mu/N)`$ and $`Y_i=X_i\bmod2`$ to
-couple $`\sum_iY_i\sim\operatorname{Bin}(N,p_N)`$ below
-$`\sum_iX_i\sim\operatorname{Pois}(\mu)`$ pointwise. Thus the
+$`X_i\sim\mathrm{Pois}(\mu/N)`$ and $`Y_i=X_i\bmod2`$ to
+couple $`\sum_iY_i\sim\mathrm{Bin}(N,p_N)`$ below
+$`\sum_iX_i\sim\mathrm{Pois}(\mu)`$ pointwise. Thus the
 captured probability is at least $`1-\varepsilon^2`$ at every $`N`$,
 including when this tolerance is exactly on a Poisson CDF boundary.
 The finite-rank theorem gives the upper bound and zero-cost case.
@@ -256,7 +256,7 @@ The finite-rank theorem gives the upper bound and zero-cost case.
 For $`k>s`$, let $`F_N`$ be the binomial CDF, and
 $`w_{k,N}=(1-p_N)^{N-k}p_N^k`$ the probability of an individual
 weight-$`k`$ string. There are at most $`2N^s`$ syndromes. Since
-$`0<p_N<1/2`$, each retained string of weight at least $`k`$ has weight
+$`0\lt p_N\lt 1/2`$, each retained string of weight at least $`k`$ has weight
 at most $`w_{k,N}`$. Therefore
 
 ```math
