@@ -4,7 +4,7 @@
 
 Two remote qubits undergo parity dephasing for a fixed duration. Its unread evolution is a shared-random mixture of local Pauli operations. A jump record is also free to generate. Reproducing its efficient diffusive measurement record, with quantum outputs available for interventions between weak steps, requires a growing supply of shared entanglement.
 
-The central result gives the **exact initial Bell-pair cost at fixed whole-process purified error** for the efficient instrument and sharp fixed-time resolution laws at both perfect and imperfect efficiency. It allows arbitrary correlated resources, local storage, adaptation and reuse generated from the charged Bell supply. Local operations and classical communication are free; quantum communication is absent.
+The central results give the **exact initial Bell-pair cost at fixed whole-process purified error** for the efficient instrument and hidden linear sign errors, and sharp fixed-time resolution laws for independent and specified temporally correlated record errors. It allows arbitrary correlated resources, local storage, adaptation and reuse generated from the charged Bell supply. Local operations and classical communication are free; quantum communication is absent.
 
 ## Same generator, different resource costs
 
@@ -75,6 +75,31 @@ The coefficient counts how many coherent excitations must be retained at the sta
 
 The [mixed-meter and trace-distance analysis](science/inefficient_record.md) also gives a half-trace-distance logarithmic lower bound when $`0\lt\epsilon\lt\zeta\mu e^{-\mu}`$. At zero efficiency, the fair reported sign and the unread channel can both be simulated exactly with shared randomness.
 
+## Identical local flag noise can have different Bell costs
+
+The independent-error efficiency law assumes independent sign flips. Instead, let a hidden
+fair binary seed determine a temporally correlated sign-error vector, without giving the seed
+to the users. The [exact sector-rank theorem](science/correlated_sign_cost.md#exact-finite-rank-theorem)
+evaluates the finite purified-error Bell cost from a sum of Schmidt weights in locally
+distinguishable syndrome sectors.
+
+A binary BCH-derived family has exactly iid fair error-sign marginals on every selected set
+of up to $`2s+1`$ slots, a zero-contrast diagnostic identical to independent fair corruption.
+For fixed $`\mu>0,0\lt\epsilon\lt 1`$ and fixed integer $`s\ge0`$, along
+$`N=2^\ell`$ the [correlated-sign law](science/correlated_sign_cost.md#fixed-duration-optimal-bell-law) is
+
+```math
+C_{P,H}^{\epsilon}(N,p_N)=(k_\epsilon-s)_+\log_2N+O_{s,\mu,\epsilon}(1).
+```
+
+Here $`k_\epsilon`$ is the efficient meter's Poisson quantile defined above. At
+$`\mu=1,\epsilon=0.1`$, the affine family ($`s=1`$) agrees on all triples of
+error signs with the free iid fair-sign model, but at 128 slots needs 16 Bell pairs.
+The five-wise family needs nine, while iid fair corruption costs zero. This equality
+of selected error-sign marginals does not imply equality of the complete record and
+quantum-output experiments with other slots accessible. The law is for an explicit
+hidden-sign family, not an arbitrary detector correlation model.
+
 ## Read and reproduce
 
 Start with the [scientific route](science/README.md), [model](science/model.md), [resource equivalence](science/resource_equivalence.md), and [unraveling comparison](science/unraveling_gap.md). The [continuum and cadence discussion](science/continuum_and_cadence.md) states precisely what the limiting result means. The [related-work account](references/RELATED_WORK.md) credits the existing weak meter and resource-simulation machinery.
@@ -84,6 +109,7 @@ Run the finite checks from the repository root:
 ```sh
 python -m pip install -r requirements.txt
 python tools/verify.py
+python tools/verify_correlated_sign_cost.py --output verification/correlated_sign_results.json
 ```
 
 The [verification guide](verification/README.md) identifies the checked algebra, finite spectra, examples and numerical limitations. Analytical proofs establish the all-size claims. The [LLM reading guide](llms.txt) maps questions to authoritative pages.
@@ -96,7 +122,7 @@ Start with the [learning route](learning/README.md), or use the [science route](
 
 ## Physical scope
 
-The divergent limit permits increasingly frequent local interventions and retention of intermediate outputs during a fixed experiment. A restricted experiment with only initial/final quantum access has a bounded-cost realization. This does not assert infinite cost for every fixed-bandwidth physical monitor. Local memory, communication delay, other detector-noise models, gate synthesis and thermodynamic reset are separate resources or models.
+The divergent limit permits increasingly frequent local interventions and retention of intermediate outputs during a fixed experiment. The correlated-sign theorem assumes a known, input-independent sign law and an unobserved seed; the iid efficiency theorem remains a separate result. A restricted experiment with only initial/final quantum access has a bounded-cost realization. This does not assert infinite cost for every fixed-bandwidth physical monitor. Local memory, communication delay, other detector-noise models, gate synthesis and thermodynamic reset are separate resources or models.
 
 ## Purpose and contact
 
