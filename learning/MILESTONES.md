@@ -320,23 +320,23 @@ The educational anchor is Mark M. Wilde, *Quantum Information Theory*, second ed
 
 ### M29
 
-**Assemble the scope of each completed resource claim**
+**Read the syndrome sectors of a temporally correlated record**
 
-- **Central question:** Which source interface, metric, efficiency, error threshold, and order of limits belong to each result?
-- **Target:** Give one consistent comparison of the purified-error laws at both detector efficiencies, trace-distance growth, and the free zero-contrast and bounded-cadence cases.
-- **Dependencies and story role:** Uses M15 and M18–M28. It checks the scientific conclusion at the complete-task level.
-- **Conceptual connection:** A resource law is a statement about an operational task with fixed quantifiers; changing an interface or error convention can change the claim.
-- **Project source:** [Model](../science/model.md), [metric comparison](../science/bell_cost.md#a-trace-distance-process-error), [Poisson law](../science/poisson_limit.md#a-sharp-quantile-law), [noisy-record quantile](../science/noisy_meter_quantile.md) and [noisy half-trace result](../science/inefficient_record.md#fixed-time-consequence), and [cadence limits](../science/continuum_and_cadence.md#three-different-limits).
-- **Wilde pointer:** §§9.1–9.3 and 19.3.
+- **Central question:** Why can several identical fair-sign calibrations fail to identify the full Bell-supply cost?
+- **Target:** Average the hidden seed's characters, derive the exact sum of captured Schmidt weights over locally distinguishable pure sectors, and combine the BCH-column independence and sector packing with the Poisson coupling.
+- **Dependencies and story role:** Uses M09, M17–M23 and M26–M28. It extends the matched comparison from iid sign flips to a specified temporally correlated law.
+- **Conceptual connection:** A local syndrome measurement can preserve coherence within each sector. The resulting resource cost is governed by how many coherent positions survive per sector, not by a marginal detector efficiency alone.
+- **Project source:** [Correlated-sign theorem](../science/correlated_sign_cost.md#exact-finite-rank-theorem), [limited-independence law](../science/correlated_sign_cost.md#fixed-duration-optimal-bell-law).
+- **Wilde pointer:** §§3.8, 9.2 and 19.2; the coding-theoretic ingredients and the sector-counting result are separately attributed in the scientific account.
 
 ### M30
 
 **Place the result after its inherited ingredients**
 
 - **Central question:** After the known primitives and proof methods are credited, what does this project establish about distributed monitored dynamics?
-- **Target:** Connect the known weak meter, sequential resource-seizing framework, Schmidt conversion, and archived-history method to the exact fixed-error resolution law and its specified noisy-record extension; retain the temporal-access and resource qualifications.
+- **Target:** Connect the known weak meter, sequential resource-seizing framework, Schmidt conversion, and archived-history method to the exact fixed-error resolution law and its independent and correlated noisy-record extensions; retain the temporal-access and resource qualifications, including the purified versus half-trace metrics and the distinction between selected sign-error marginals and whole-process tests.
 - **Dependencies and story role:** Uses the complete narrative M13–M29. It closes the argument from the requested interface to the supported contribution.
 - **Conceptual connection:** A familiar construction can support a new operational consequence when its complete task, limiting family, and charged resources are made explicit.
-- **Project source:** [Scientific route and central result](../science/README.md), [unraveling separation](../science/unraveling_gap.md#what-the-separation-establishes), and [related work with attribution boundaries](../references/RELATED_WORK.md).
+- **Project source:** [Scientific route and central result](../science/README.md), [unraveling separation](../science/unraveling_gap.md#what-the-separation-establishes), [metric comparison](../science/bell_cost.md#a-trace-distance-process-error), [cadence limits](../science/continuum_and_cadence.md#three-different-limits), and [related work with attribution boundaries](../references/RELATED_WORK.md).
 - **Wilde pointer:** §§1.2, 6.1 and 19.3 for the operational resource perspective; the linked scientific account supplies the project's contribution.
 

@@ -84,4 +84,12 @@ For any fixed retained error, only finitely many excitations are needed, but cho
 
 For the specified inefficient detector, the resource becomes mixed. The [noisy-meter quantile](../science/noisy_meter_quantile.md) applies the pure-state conversion idea in §19.2 to a weaker meter and uses a local classical replacement to obtain the mixed state. The converse uses Schmidt number, permutation symmetry, and the fidelity conventions of §9.2. The [half-trace-distance analysis](../science/inefficient_record.md) uses a separate relative-entropy witness.
 
+## When mixed histories have identifiable sectors
+
+For the correlated-sign extension, the hidden binary seed induces a mixture of locally distinguishable pure meter histories. Use §3.8 for the sector Schmidt probabilities, §4.6 for local syndrome measurements, §9.2 for fidelity, and §19.2 for deterministic pure-state conversions. The sector labels are computed from local meter strings, not supplied in the detector's report. The key is that the local projectors preserve coherence among all strings sharing the same syndrome.
+
+The [exact rank-sum theorem](../science/correlated_sign_cost.md#exact-finite-rank-theorem) combines the pure Schmidt-mass bound with direct-sum fidelity: the best simulator can change the probabilities of the sectors while keeping its fixed Bell supply. The classical character average and BCH-column independence are described and attributed in the same scientific account. They are not asserted to be results from the selected quantum-information textbook.
+
+The [limited-independence law](../science/correlated_sign_cost.md#fixed-duration-optimal-bell-law) then combines syndrome-size counting with the existing Poisson coupling. It tests a precise distinction between matching local sign diagnostics and implementing a full recorded process.
+
 Continue with the [two-slot example](WORKED_EXAMPLE.md), then the [milestone route](MILESTONES.md). The [unraveling comparison](../science/unraveling_gap.md) explains why neither the free unread channel nor the constant-cost final-only QND record invalidates the intervened-process law.

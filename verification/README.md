@@ -4,9 +4,10 @@ From the repository root, install `requirements.txt` if needed and run:
 
 ```bash
 python tools/verify.py
+python tools/verify_correlated_sign_cost.py --output verification/correlated_sign_results.json
 ```
 
-This runs the deterministic tests, writes `verification/results.json`, and
+The first command runs the deterministic tests, writes `verification/results.json`, and
 regenerates `verification/resource_cost.svg`. The random seed is fixed. Tests
 also run through `python -m unittest discover -s tests -v`.
 
@@ -54,6 +55,24 @@ and its maximally-entangled fidelity. These are finite matrix checks of the
 robustness mechanism; they do not prove its asymptotic resource converse.
 
 The noisy-record quantile tests check the local-replacement decomposition, the weight-sector incidence expansion, projector diagonals, and captured thinning mass by exact rational arithmetic. High-precision examples illustrate the changed Poisson coefficient and check finite CDF dominance. The analytic coupling establishes the threshold equality.
+
+The correlated-sign tests independently compare uniform hidden-seed marginals,
+binary syndrome histograms, sector packing counts and the finite rank-sum
+mass. Small rational-parameter examples use exact integers; the larger
+run evaluates $`p_N`$ at 60 decimal digits and uses integer arithmetic
+on that supplied rational. It records both adjacent Bell-supply mass bounds,
+including omitted high-weight tail mass for the largest examples; a rational
+alternating-Taylor enclosure for the physical parameter and product Bernoulli
+coupling separately certify the decisions at these strict margins. This does
+not promise a numerical resolution of arbitrary transcendental equalities.
+The separate tool writes [correlated sign results](correlated_sign_results.json).
+Matrix checks compare directly averaged phase resources and optimal
+rank-truncated mixtures with their sector formulas. Four-slot tests compare
+every unnormalized report branch with seed averaging for a reference-entangled
+input and report-dependent controls. The seed is not supplied to those controls.
+The small rational example in the learning route is checked by the unit tests.
+The optimal-LOCC, fixed-error and simultaneous growing-slot conclusions depend
+on the [analytical proof](../science/correlated_sign_cost.md).
 
 These checks can catch finite circuit, normalization, spectrum-ordering,
 quantile, and resource-convention errors. They are not proofs of the causal

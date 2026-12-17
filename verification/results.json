@@ -1,9 +1,9 @@
 {
   "validation": "finite deterministic checks, not proof or priority certification",
-  "python": "3.12.14",
+  "python": "3.12.16",
   "numpy": "2.3.5",
   "scipy": "1.17.0",
-  "tests_run": 19,
+  "tests_run": 23,
   "mu": "1",
   "p_evaluation_decimal_precision": 60,
   "rank_arithmetic": "exact integers for supplied finite-decimal p_N and epsilon",

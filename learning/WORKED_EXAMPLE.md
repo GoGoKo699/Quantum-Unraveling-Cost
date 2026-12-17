@@ -34,7 +34,7 @@ For this table only, label $`|+\rangle`$ by $`0`$ and $`|-\rangle`$ by $`1`$. A 
 | 10 | 10 | 0.09 | 0.99 |
 | 11 | 11 | 0.01 | 1.00 |
 
-The equal middle terms can be ordered either way. Exact simulation requires all four nonzero terms, hence two Bell pairs. If arbitrary shared pure states are priced by their entropy instead, the exact minimum is $`2h_2(0.1)\approx0.938`$ ebits. That entropy value is not an exact supply of $`0.938`$ Bell pairs.
+The equal middle terms can be ordered either way. Exact simulation requires all four nonzero terms, hence two Bell pairs. If arbitrary shared pure states are priced by their entropy instead, the exact minimum is $`2h_2$`0.1`$\approx0.938`$ ebits. That entropy value is not an exact supply of $`0.938`$ Bell pairs.
 
 ## Allow purified strategy error 0.2
 
@@ -77,3 +77,19 @@ Prepare the selected truncated **joint** resource before the run. The two local 
 This is why one first compresses the joint resource and then executes the causal protocol. Assigning a separate arbitrary tolerance to each slot would answer a different accounting question and can miss the best collective approximation.
 
 For a continuous-monitoring interpretation one chooses $`\mu=-\ln(0.8)`$ at $`N=2`$, so that $`p_N=(1-e^{-2\mu/N})/2=0.1`$. As $`N`$ increases while that $`\mu`$ stays fixed, the individual slot probabilities change. The [Poisson law](../science/poisson_limit.md) analyzes that family; this two-slot table is an exact finite example rather than evidence for its asymptotic proof.
+
+
+## A four-slot correlated-sign comparison
+
+Use four slots labeled by the two-bit vectors $`00,01,10,11`$ and the hidden fair affine error sign $`(-1)^{a_0+a_1v_1+a_2v_2}`$.
+Any three of the four affine columns are linearly independent, so any three error signs are fair and mutually independent. The complete vector has even parity, however.
+
+The syndrome of an excitation string consists of its parity and the xor of its occupied slot labels. Each of the eight syndromes has two complementary strings, since the xor of all four labels is zero. With $`p=0.19`$, the two strings share the same sector and their amplitudes form a pure Schmidt pair; the vacuum sector contains the vacuum and the all-ones string. For the independent fair-error law, all sixteen strings are separate sectors, so the target is separable.
+
+For the affine model the exact zero-error solution requires one Bell pair (largest sector rank two). At nonzero error, the optimal rank-one captured mass is obtained by choosing the larger of the two weights in each syndrome. There is one vacuum sector, four sectors with a single-excitation heavier string, and three sectors with equal two-excitation weights. The sum is
+
+```math
+(1-p)^4+4p(1-p)^3+3p^2(1-p)^2=0.90541800.
+```
+
+So purified error $`0.1`$ requires one Bell pair, while independent fair errors cost zero even at zero error. The exact minimum zero-Bell error is the square root of one minus the captured mass. The arithmetic here illustrates the [sector formula](../science/correlated_sign_cost.md#exact-finite-rank-theorem), not a restriction of its converse to four slots.
