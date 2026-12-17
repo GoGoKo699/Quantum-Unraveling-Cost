@@ -60,10 +60,19 @@ average-success cost or an independent approximation to each slot.
 The hidden sign distribution induces the joint meter state
 
 ```math
-\Omega_H=\mathbb E_u
- |\Phi_u\rangle\langle\Phi_u|,\qquad
- |\Phi_u\rangle=\sum_x\sqrt{w_x}(-1)^{u\cdot Hx}|x,x\rangle
- =\bigotimes_{i=1}^N
+\Omega_H=\mathbb E_u|\Phi_u\rangle\langle\Phi_u|,
+```
+
+where
+
+```math
+|\Phi_u\rangle=\sum_x\sqrt{w_x}(-1)^{u\cdot Hx}|x,x\rangle.
+```
+
+Equivalently, in product form,
+
+```math
+|\Phi_u\rangle=\bigotimes_{i=1}^N
  \big(\sqrt{1-p}|00\rangle+(-1)^{u\cdot h_i}\sqrt p|11\rangle\big).
 ```
 
