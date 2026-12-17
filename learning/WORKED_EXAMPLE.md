@@ -34,7 +34,7 @@ For this table only, label $`|+\rangle`$ by $`0`$ and $`|-\rangle`$ by $`1`$. A 
 | 10 | 10 | 0.09 | 0.99 |
 | 11 | 11 | 0.01 | 1.00 |
 
-The equal middle terms can be ordered either way. Exact simulation requires all four nonzero terms, hence two Bell pairs. If arbitrary shared pure states are priced by their entropy instead, the exact minimum is $`2h_2$`0.1`$\approx0.938`$ ebits. That entropy value is not an exact supply of $`0.938`$ Bell pairs.
+The equal middle terms can be ordered either way. Exact simulation requires all four nonzero terms, hence two Bell pairs. If arbitrary shared pure states are priced by their entropy instead, the exact minimum is $`2h_2(0.1)\approx0.938`$ ebits. That entropy value is not an exact supply of $`0.938`$ Bell pairs.
 
 ## Allow purified strategy error 0.2
 
